@@ -1,0 +1,11 @@
+{
+  "bridge": {
+    "weekday": 5,
+    "jr":   { "start": "17:00", "end": "18:00" },
+    "main": { "start": "18:00", "end": "19:30" },
+    "cancelled": {}
+  },
+  "events": [],
+  "banner": "",
+  "verse_override": { "ref": "", "text": "" }
+}
