@@ -1,6 +1,6 @@
 {
-  "friday_open": true,
-  "friday_note": "BRIDGE STARTS AT 5:00 PM",
+  "friday_open": false,
+  "friday_note": "CLOSED FOR WINTER BREAK",
   "reminder": "Sign in + Bring a Friend",
   "event_name": "LOCK-IN",
   "event_epoch": 1767225600
