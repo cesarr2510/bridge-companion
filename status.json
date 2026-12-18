@@ -1,7 +1,7 @@
 {
-  "friday_open": true,
-  "friday_note": "Bridge starts 5:00 PM",
-  "reminder": "Bring friend + check in",
+  "friday_open": false,
+  "friday_note": "CLOSED FOR WINTER BREAK",
+  "reminder": "GITHUB SYNC CHECK",
   "event_name": "LOCK-IN",
   "event_epoch": 1767225600
 }
